@@ -1,0 +1,19 @@
+# Bytecode & build outputs
+bin/
+out/
+*.class
+
+# Word drafts & lock files (only final PDF is committed)
+*.docx
+~$*
+
+# Local helper scripts & private notes
+jalankan_semua.ps1
+Contekan_*.md
+
+# IDE / OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net" modified="2026-12-22T07:00:00.000Z" agent="draw.io" version="24.7.17">
+  <diagram id="05_observer" name="05_observer">
+    <mxGraphModel dx="1040" dy="405" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1040" pageHeight="405" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;span style=&quot;font-size:11px;font-weight:normal;color:#334155;&quot;&gt;&amp;#171;Subject&amp;#187;&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:14px;color:#0F172A;&quot;&gt;PengembalianAlat&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=54;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="30" y="25" width="400" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="- pengamat: List&amp;lt;PengamatRusak&amp;gt;" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="2">
+          <mxGeometry y="54" width="400" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="+ attach(p: PengamatRusak): void&lt;br&gt;+ detach(p: PengamatRusak): void&lt;br&gt;+ laporRusak(kodeAlat: String, ket: String): void" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="2">
+          <mxGeometry y="89" width="400" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;span style=&quot;font-size:11px;font-weight:normal;color:#334155;&quot;&gt;&amp;#171;interface&amp;#187;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;color:#334155;&quot;&gt;&amp;#171;Observer&amp;#187;&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:14px;font-style:italic;color:#0F172A;&quot;&gt;PengamatRusak&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=70;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="585" y="42" width="420" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="5">
+          <mxGeometry y="70" width="420" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;i&gt;+ onAlatRusak(kodeAlat: String, ket: String): void&lt;/i&gt;" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="5">
+          <mxGeometry y="88" width="420" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;span style=&quot;font-size:11px;font-weight:normal;color:#334155;&quot;&gt;&amp;#171;ConcreteObserver&amp;#187;&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:14px;color:#0F172A;&quot;&gt;RiwayatObserver&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=54;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="30" y="260" width="305" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="8">
+          <mxGeometry y="54" width="305" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="+ onAlatRusak(kodeAlat, ket): void" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="8">
+          <mxGeometry y="72" width="305" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="&lt;span style=&quot;font-size:11px;font-weight:normal;color:#334155;&quot;&gt;&amp;#171;ConcreteObserver&amp;#187;&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:14px;color:#0F172A;&quot;&gt;StokObserver&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=54;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="365" y="260" width="305" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="11">
+          <mxGeometry y="54" width="305" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="+ onAlatRusak(kodeAlat, ket): void" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="11">
+          <mxGeometry y="72" width="305" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="&lt;span style=&quot;font-size:11px;font-weight:normal;color:#334155;&quot;&gt;&amp;#171;ConcreteObserver&amp;#187;&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:14px;color:#0F172A;&quot;&gt;KalabObserver&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=54;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="700" y="260" width="305" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="14">
+          <mxGeometry y="54" width="305" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="+ onAlatRusak(kodeAlat, ket): void" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="14">
+          <mxGeometry y="72" width="305" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="" style="rounded=0;startArrow=diamondThin;startFill=0;startSize=14;endArrow=open;endFill=0;endSize=10;html=1;strokeColor=#1E293B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="103" as="sourcePoint" />
+            <mxPoint x="585" y="103" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" value="pengamat" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" vertex="1" parent="1">
+          <mxGeometry x="471" y="81" width="72" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" vertex="1" parent="1">
+          <mxGeometry x="549" y="109" width="32" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="" style="rounded=0;endArrow=none;html=1;dashed=1;dashPattern=6 5;strokeColor=#1E293B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="182" y="222" as="sourcePoint" />
+            <mxPoint x="852" y="222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" value="" style="rounded=0;endArrow=none;html=1;dashed=1;dashPattern=6 5;strokeColor=#1E293B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="182" y="260" as="sourcePoint" />
+            <mxPoint x="182" y="222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" value="" style="rounded=0;endArrow=none;html=1;dashed=1;dashPattern=6 5;strokeColor=#1E293B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="517" y="260" as="sourcePoint" />
+            <mxPoint x="517" y="222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" value="" style="rounded=0;endArrow=none;html=1;dashed=1;dashPattern=6 5;strokeColor=#1E293B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="852" y="260" as="sourcePoint" />
+            <mxPoint x="852" y="222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="24" value="" style="rounded=0;endArrow=block;endFill=0;endSize=12;html=1;dashed=1;dashPattern=6 5;strokeColor=#1E293B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="795" y="222" as="sourcePoint" />
+            <mxPoint x="795" y="165" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

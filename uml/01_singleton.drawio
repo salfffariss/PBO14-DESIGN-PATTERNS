@@ -1,0 +1,35 @@
+<mxfile host="app.diagrams.net" modified="2026-12-22T07:00:00.000Z" agent="draw.io" version="24.7.17">
+  <diagram id="01_singleton" name="01_singleton">
+    <mxGraphModel dx="560" dy="290" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="560" pageHeight="290" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;span style=&quot;font-size:11px;font-weight:normal;color:#334155;&quot;&gt;&amp;#171;Singleton&amp;#187;&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:14px;color:#0F172A;&quot;&gt;DatabaseLab&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=54;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="35" y="25" width="345" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;u&gt;- instance: DatabaseLab&lt;/u&gt;&lt;br&gt;- labAktif: String" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="2">
+          <mxGeometry y="54" width="345" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="- DatabaseLab()&lt;br&gt;&lt;u&gt;+ getInstance(): DatabaseLab&lt;/u&gt;&lt;br&gt;+ getLabAktif(): String&lt;br&gt;+ setLabAktif(labAktif: String): void" style="text;strokeColor=#1E293B;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontColor=#1E293B;strokeWidth=1.2;lineHeight=145;" vertex="1" parent="2">
+          <mxGeometry y="110" width="345" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="" style="rounded=0;endArrow=open;endFill=0;endSize=10;html=1;strokeColor=#1E293B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="83" as="sourcePoint" />
+            <mxPoint x="380" y="174" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="460" y="83" />
+              <mxPoint x="460" y="174" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" value="instance" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" vertex="1" parent="1">
+          <mxGeometry x="432" y="117" width="56" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" vertex="1" parent="1">
+          <mxGeometry x="392" y="179" width="34" height="18" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
